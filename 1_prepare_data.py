@@ -1,15 +1,4 @@
-"""Step 1: transcripts -> de-identified answer segments -> preprocessed corpora + corpus statistics.
 
-1. Convert the 5 transcripts (Word, WebVTT-in-Word, PDF) to text and parse speaker turns (INT / TEEN / FAMILY).
-2. Replace names with role tokens from data/private/deid_names.json; strip transcription tags.
-3. Segment: one speaker's answer to one interviewer question; drop the sonar sound test.
-4. Preprocess: remove fillers, split answers > 150 words, Track A = spaCy lemmas of content words;
-   answers under 10 words or with < 3 content words are left out (224 analyzable).
-5. Topic-model corpus: drop relayed questions in 2.2, 13 extra stopwords, >= 3 content words (206).
-
-out: data/interim/{turns,segments,analyzable,topic_corpus}.csv (private)
-     outputs/tables/corpus_stats.csv, results.json["data"]
-"""
 import collections
 import re
 import shutil
