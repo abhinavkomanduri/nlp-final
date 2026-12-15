@@ -1,15 +1,4 @@
-"""Step 4: COM-B and sentiment classification, scored against the hand labels (RQ2).
 
-Zero-shot (no training examples): each label gets a short description (config.py); answers and descriptions
-  are embedded with the same spaCy lg word vectors, centered, and each answer takes the most similar label.
-  NLI zero-shot (bart-large-mnli) is added if run_hf_models.py has written data/hf/nli_*.csv.
-Sentiment models: VADER; SST-2 DistilBERT with a neutral cutoff of 0.75; emotion BERT grouped into pos/neu/neg
-  (both from data/hf/sst2_emotion.csv, written by run_hf_models.py).
-Evaluation: accuracy, macro-F1, Cohen's kappa vs labels/hand_labels.csv (one reader) and a majority baseline;
-  agreement (NMI) between all topic models.
-
-out: data/interim/predictions.csv; outputs/tables/eval_*, model_agreement_nmi; figures; results.json
-"""
 import numpy as np
 import pandas as pd
 import spacy
