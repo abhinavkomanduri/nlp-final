@@ -1,13 +1,4 @@
-"""Step 2: k-means, LDA, NMF, LSA and saturation (RQ1, RQ3).
 
-k-means : 224 analyzable answers, TF-IDF (1-2 grams) -> LSA 10 dims; k from silhouette, Davies-Bouldin and
-          seed stability; every answer checked against its cluster's name (labels/kmeans_on_label.csv).
-LDA/NMF/LSA: 206-answer topic-model corpus; k = 4-12 compared on c_v, NPMI, diversity, stability,
-          perplexity (LDA), reconstruction error (NMF) and human clear/mixed ratings. Chosen: NMF 8, LDA 6, LSA 8.
-Saturation: all 120 interview orderings (Guest et al., 2020).
-
-out: data/interim/analysis_set.csv, nmf_W.npy (private); outputs/tables + figures; results.json
-"""
 from itertools import permutations
 
 import numpy as np
