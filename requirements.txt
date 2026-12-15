@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+gensim
+spacy>=3.7,<4
+spacy-curated-transformers
+bertopic
+umap-learn
+hdbscan
+vaderSentiment
+matplotlib
+python-docx
+pdfplumber
+# then: for m in sm md lg trf; do python -m spacy download en_core_web_$m; done
+# optional (run_hf_models.py): transformers torch sentence-transformers contractions
