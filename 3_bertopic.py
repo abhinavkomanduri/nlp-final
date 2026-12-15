@@ -1,12 +1,4 @@
-"""Step 3: BERTopic with different document embeddings (RQ1).
 
-Embeddings: spaCy en_core_web_lg IDF-weighted word vectors (selected), spaCy RoBERTa (en_core_web_trf,
-mean-pooled, centered), and MiniLM if run_hf_models.py has written data/hf/minilm_embeddings.npy.
-UMAP -> HDBSCAN -> class-based TF-IDF, 5 seeds each. Besides coherence and stability, each clustering is
-compared (NMI) with things that are not topics (interview, answer length) and with the NMF topics.
-
-out: data/interim/bertopic.csv, emb_spacy_lg.npy; outputs/tables/bertopic_*; figure; results.json
-"""
 import numpy as np
 import pandas as pd
 import spacy
