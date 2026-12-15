@@ -1,12 +1,4 @@
-"""Optional: run the Hugging Face models on a computer that can reach huggingface.co (about 2.5 GB download).
 
-    pip install transformers torch sentence-transformers contractions
-    python run_hf_models.py                    # after 1_prepare_data.py and 2_topic_models.py
-    python 3_bertopic.py && python 4_classify.py && python 5_synthesis.py
-
-Writes data/hf/ (private): sst2_emotion.csv (SST-2 + emotion), minilm_embeddings.npy + minilm_segment_ids.csv,
-nli_comb.csv and nli_sentiment.csv (bart-large-mnli zero-shot). Models run locally; text never leaves the computer.
-"""
 import sys
 
 import numpy as np
