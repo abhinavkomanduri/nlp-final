@@ -1,13 +1,3 @@
-"""Step 5: synthesis and report tables (RQ1 x RQ2), plus a privacy check.
-
-- COM-B component and sentiment by NMF topic and by speaker (hand labels; SST-2 for comparison)
-- case-document candidates for the Synthesis section (private file: contains answer text)
-- report tables: unsupervised results and classifier results (best in bold, ↑ / ↓), workflow figure
-- checks that report quotes are verbatim and that no private name appears in outputs/ or labels/
-
-out: outputs/tables/{comb_by_topic, sentiment_by_topic, sentiment_by_speaker, table_unsupervised, table_classifiers}
-     outputs/figures/{comb_by_topic, sentiment_by_topic, workflow}; data/interim/case_candidates.csv (private)
-"""
 import json
 import re
 
